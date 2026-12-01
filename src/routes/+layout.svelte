@@ -3,6 +3,7 @@
 	import Footer from './Footer.svelte';
 	import Sky from '$lib/sky/Sky.svelte';
 	import CoinDrop from '$lib/components/CoinDrop.svelte';
+	import Cursor from '$lib/components/Cursor.svelte';
 	import { play } from '$lib/sound.svelte';
 	import '../app.css';
 	import { page } from '$app/state';
@@ -70,6 +71,7 @@
 
 <Sky />
 <CoinDrop />
+<Cursor />
 
 <div class="app">
 	<Header />
