@@ -162,7 +162,7 @@ export const accessoryModifierGame: GameConfig<Modifier> = {
 	slug: 'accessory-modifier',
 	title: 'Accessory Modifierdle',
 	noun: 'accessory modifier',
-	icon: '/ui/games/accessory-modifier.gif',
+	icon: '/ui/games/accessory-modifier.png',
 	entries: accessoryMods,
 	attributes: [column.value, column.damage, column.crit, column.effects]
 };

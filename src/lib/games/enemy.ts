@@ -27,7 +27,7 @@ export const enemyGame: GameConfig<Enemy> = {
 	slug: 'enemy',
 	title: 'Enemydle',
 	noun: 'enemy',
-	icon: '/ui/games/enemy.gif',
+	icon: '/ui/games/enemy.png',
 	entries: data as Enemy[],
 	firstColumn: 'Enemy',
 	theme: (e) => (e.hardmode ? 'Pink' : 'Green'),

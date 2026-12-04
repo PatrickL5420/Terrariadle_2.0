@@ -27,7 +27,7 @@ export const bossGame: GameConfig<Boss> = {
 	slug: 'boss',
 	title: 'Bossdle',
 	noun: 'boss',
-	icon: '/ui/games/boss.gif',
+	icon: '/ui/games/boss.png',
 	entries: data as Boss[],
 	firstColumn: 'Boss',
 	theme: (b) => categoryTheme[b.category] ?? 'White',

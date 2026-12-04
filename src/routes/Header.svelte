@@ -117,7 +117,7 @@
 		transition: transform 0.1s;
 	}
 
-	/* GameIcon sizes the icon itself (whole-number scaling); don't squeeze it to 70%. */
+	/* GameIcon sizes the icon itself (all the same size); don't squeeze it to 70%. */
 	.hotbar :global(.game-icon) {
 		max-width: none;
 		max-height: none;
