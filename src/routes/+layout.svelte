@@ -61,7 +61,7 @@
 
 <svelte:head>
 	<title>{title}</title>
-	<link rel="icon" type="image/png" href="/items/Magic Mirror.png" />
+	<link rel="icon" type="image/png" href="/favicon.png" />
 
 	<meta property="og:type" content="website" />
 	<meta property="og:site_name" content="terraGauntlet" />

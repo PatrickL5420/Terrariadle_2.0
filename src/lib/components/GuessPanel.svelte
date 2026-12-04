@@ -51,12 +51,12 @@
 		<div class="clue tooltip-box">
 			<span class="clue-label">{game.clueLabel}</span>
 			{#if clueImage}
-				<p class="clue-item">
+				<p class="clue-item selectable">
 					<span class="slot"><img src={imageUrl(clueImage)} alt="" /></span>
 					{clue}
 				</p>
 			{:else}
-				<p>{clue}{clueDone ? '' : ' …'}</p>
+				<p class="selectable">{clue}{clueDone ? '' : ' …'}</p>
 			{/if}
 			{#if !clueDone}
 				<Button size="sm" icon="next" onclick={onNextWord}>Next word</Button>

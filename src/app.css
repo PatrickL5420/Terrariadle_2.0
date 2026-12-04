@@ -36,6 +36,25 @@
 		0 -1.5px 0 #000;
 }
 
+/* UI text and images can't be highlighted or dragged off, like the game's. Fields typed in, and
+   text meant to be read off (`.selectable`: the Angler's quest), can be. */
+body {
+	-webkit-user-select: none;
+	user-select: none;
+}
+
+img {
+	-webkit-user-drag: none;
+}
+
+input,
+textarea,
+[contenteditable],
+.selectable {
+	-webkit-user-select: text;
+	user-select: text;
+}
+
 /* The background is the game's day/night sky, drawn by src/lib/sky/Sky.svelte. */
 body {
 	margin: 0;
