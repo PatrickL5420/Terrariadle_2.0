@@ -44,7 +44,10 @@
 		...Object.fromEntries(games.map((g) => [`/${g.slug}`, g.title]))
 	};
 
-	let title = $derived(titles[page.url.pathname] ?? 'terraGauntlet');
+	// The tab's title: "tGauntlet", and the mode or page after it ("tGauntlet | Fishdle").
+	let title = $derived(
+		titles[page.url.pathname] ? `tGauntlet | ${titles[page.url.pathname]}` : 'tGauntlet'
+	);
 </script>
 
 <svelte:window onpointerover={onPointerOver} onpointerdown={onPointerDown} />
@@ -61,7 +64,7 @@
 
 <svelte:head>
 	<title>{title}</title>
-	<link rel="icon" type="image/png" href="/items/Magic Mirror.png" />
+	<link rel="icon" type="image/png" href="/favicon.png" />
 
 	<meta property="og:type" content="website" />
 	<meta property="og:site_name" content="terraGauntlet" />

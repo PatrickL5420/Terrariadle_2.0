@@ -2,30 +2,19 @@
 	import { imageUrl } from '$lib/images';
 
 	/**
-	 * A game's icon (static/ui/games/, from the game's emotes and menu icons), scaled by a whole
-	 * number (at most `size` px) so the pixel art stays crisp. The icons range from 14 to 30 px.
+	 * A game's icon (static/ui/games/, from the game's emotes and menu icons). The icons range
+	 * from 14 to 30 px; each fills the same `size` px square (its longer side across it, centred),
+	 * so they all look the same size, point sampled so they stay sharp.
 	 */
 	let { src, size = 40, alt = '' }: { src: string; size?: number; alt?: string } = $props();
-
-	let natural = $state<[number, number] | null>(null);
-	const scale = $derived(natural ? Math.max(1, Math.floor(size / Math.max(...natural))) : 1);
 </script>
 
-<img
-	class="game-icon"
-	src={imageUrl(src)}
-	{alt}
-	width={natural ? natural[0] * scale : undefined}
-	height={natural ? natural[1] * scale : undefined}
-	onload={(e) => {
-		const img = e.currentTarget as HTMLImageElement;
-		natural = [img.naturalWidth, img.naturalHeight];
-	}}
-/>
+<img class="game-icon" src={imageUrl(src)} {alt} width={size} height={size} />
 
 <style>
 	.game-icon {
 		flex-shrink: 0;
+		object-fit: contain;
 		image-rendering: pixelated;
 	}
 </style>

@@ -123,13 +123,16 @@
 						{today.solved === 1 ? 'player has' : 'players have'} solved today's {game.noun}
 					</p>
 					{#if yesterday}
-						<Panel tone="inset" class="yesterday">
+						<Panel tone="outer" class="yesterday">
 							{@const image = today.yesterdayClue?.image ?? yesterday.image}
-							<span class="slot">
-								<WikiLink {game} entry={yesterday}>
-									{#if image}<img src={imageUrl(image)} alt="" />{/if}
-								</WikiLink>
-							</span>
+							<!-- No empty slot for answers without a picture (modifiers). -->
+							{#if image}
+								<span class="slot">
+									<WikiLink {game} entry={yesterday}>
+										<img src={imageUrl(image)} alt="" />
+									</WikiLink>
+								</span>
+							{/if}
 							<span>
 								<span class="dim">Yesterday's {game.noun}</span><br />
 								{#if today.yesterdayClue}{today.yesterdayClue.name}:{/if}

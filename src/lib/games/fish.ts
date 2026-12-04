@@ -15,7 +15,7 @@ export const fishGame: GameConfig<Fish> = {
 	slug: 'fish',
 	title: 'Fishdle',
 	noun: 'quest fish',
-	icon: '/ui/games/fish.gif',
+	icon: '/ui/games/fish.png',
 	entries: data as Fish[],
 	firstColumn: 'Fish',
 	theme: () => 'Blue',
